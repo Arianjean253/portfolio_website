@@ -66,17 +66,4 @@ and message, then confirms that the message is ready to send to
 delivery, point the form at a backend endpoint or replace the submit handler
 with a `mailto:` flow.
 
-## Customization
 
-- **Colors, fonts, spacing:** edit the custom properties in the `:root` block at
-  the top of `css/style.css`.
-- **Content:** edit the relevant section in `index.html`.
-- **Images:** replace files in `assets/images/` and update the matching `src`
-  attributes. Keep the existing `width`/`height` attributes to avoid layout
-  shift.
-- **Interactions:** all behavior lives in `js/script.js` inside a single IIFE.
-
-## Browser Support
-
-Modern versions of Chrome, Edge, Firefox, and Safari. The site degrades
-gracefully when `IntersectionObserver` or smooth scrolling is unavailable.
